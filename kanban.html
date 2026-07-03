@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban Board</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="kanban.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">Board<span>craft</span></div>
+    <button id="add-task-btn" class="add-btn">+ New task</button>
+  </header>
+
+  <main class="board" id="board">
+
+    <section class="column" data-status="todo">
+      <div class="column-header">
+        <span class="dot dot-todo"></span>
+        <h2>To Do</h2>
+        <span class="count" id="count-todo">0</span>
+      </div>
+      <div class="task-list" id="list-todo" data-status="todo"></div>
+    </section>
+
+    <section class="column" data-status="progress">
+      <div class="column-header">
+        <span class="dot dot-progress"></span>
+        <h2>In Progress</h2>
+        <span class="count" id="count-progress">0</span>
+      </div>
+      <div class="task-list" id="list-progress" data-status="progress"></div>
+    </section>
+
+    <section class="column" data-status="review">
+      <div class="column-header">
+        <span class="dot dot-review"></span>
+        <h2>Review</h2>
+        <span class="count" id="count-review">0</span>
+      </div>
+      <div class="task-list" id="list-review" data-status="review"></div>
+    </section>
+
+    <section class="column" data-status="done">
+      <div class="column-header">
+        <span class="dot dot-done"></span>
+        <h2>Done</h2>
+        <span class="count" id="count-done">0</span>
+      </div>
+      <div class="task-list" id="list-done" data-status="done"></div>
+    </section>
+
+  </main>
+
+  <!-- New task modal -->
+  <div id="modal-overlay" class="modal-overlay">
+    <div class="modal">
+      <h2>New task</h2>
+      <form id="task-form">
+        <label>
+          Title
+          <input type="text" id="task-title" placeholder="e.g. Design landing page" required />
+        </label>
+        <label>
+          Details <span class="optional">(optional)</span>
+          <textarea id="task-desc" placeholder="Add a short description..." rows="3"></textarea>
+        </label>
+        <label>
+          Priority
+          <select id="task-priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </label>
+        <div class="modal-actions">
+          <button type="button" id="modal-cancel" class="btn-secondary">Cancel</button>
+          <button type="submit" class="btn-primary">Add task</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="kanban.js"></script>
+</body>
+</html>

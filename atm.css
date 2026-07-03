@@ -1,0 +1,58 @@
+body{
+    margin:0;
+    background:#4facfe;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial;
+}
+
+.atm{
+    width:350px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 20px gray;
+}
+
+h2{
+    margin-top:0;
+}
+
+input{
+    width:90%;
+    padding:10px;
+    margin:20px 0;
+    font-size:18px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:space-between;
+}
+
+button{
+    width:45%;
+    padding:10px;
+    font-size:17px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:first-child{
+    background:green;
+    color:white;
+}
+
+button:last-child{
+    background:red;
+    color:white;
+}
+
+#message{
+    margin-top:20px;
+    font-weight:bold;
+}

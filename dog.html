@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dog Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dog.css">
+</head>
+<body>
+
+  <div class="app">
+    <header class="header">
+      <h1>🐾 Dog<span>Roll</span></h1>
+      <p class="subtitle">Fetch a random pup, or pick a breed</p>
+    </header>
+
+    <div class="controls">
+      <select id="breed-select">
+        <option value="">Any breed</option>
+      </select>
+      <button id="fetch-btn" class="fetch-btn">Fetch a dog</button>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="paw-loader" id="loader">🐾</div>
+      <img id="dog-image" class="dog-image hidden" alt="A random dog" />
+      <p id="breed-label" class="breed-label"></p>
+    </div>
+
+    <div class="actions">
+      <button id="save-btn" class="save-btn" disabled>♥ Save to favorites</button>
+    </div>
+
+    <section class="favorites" id="favorites-section">
+      <div class="favorites-header">
+        <h2>Favorites</h2>
+        <span class="fav-count" id="fav-count">0</span>
+      </div>
+      <div class="favorites-grid" id="favorites-grid">
+        <p class="fav-empty" id="fav-empty">No favorites yet — save a dog you like!</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="dog.js"></script>
+</body>
+</html>

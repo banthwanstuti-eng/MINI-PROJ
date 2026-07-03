@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATM Machine</title>
+    <link rel="stylesheet" href="atm.css">
+</head>
+<body>
+
+<div class="atm">
+    <h2>🏧 ATM Machine</h2>
+
+    <h3>Balance</h3>
+    <h1>₹ <span id="balance">5000</span></h1>
+
+    <input type="number" id="amount" placeholder="Enter Amount">
+
+    <div class="buttons">
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="withdraw()">Withdraw</button>
+    </div>
+
+    <p id="message"></p>
+</div>
+
+<script src="atm.js"></script>
+
+</body>
+</html>

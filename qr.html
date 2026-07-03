@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="qr.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>QR Code Generator</h2>
+
+    <input
+        type="text"
+        id="text"
+        placeholder="Enter text or URL">
+
+    <button onclick="generateQR()">
+        Generate QR Code
+    </button>
+
+    <div class="imageBox">
+        <img id="qrImage">
+    </div>
+</div>
+
+<script src="qr.js"></script>
+
+</body>
+</html>

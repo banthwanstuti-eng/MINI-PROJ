@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do List</title>
+
+    <link rel="stylesheet" href="to-do.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1><i class="fa-solid fa-list-check"></i> My To-Do List</h1>
+
+        <div class="header-right">
+            <button id="themeBtn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Date & Time -->
+    <section class="date-time">
+        <h3 id="date"></h3>
+        <p id="time"></p>
+    </section>
+
+    <!-- Quote -->
+    <section class="quote-box">
+        <p id="quote"></p>
+    </section>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Input -->
+        <div class="task-input">
+
+            <input type="text"
+                id="taskInput"
+                placeholder="Enter your task...">
+
+            <select id="priority">
+
+                <option value="High">High Priority</option>
+
+                <option value="Medium" selected>
+                    Medium Priority
+                </option>
+
+                <option value="Low">
+                    Low Priority
+                </option>
+
+            </select>
+
+            <input type="date" id="dueDate">
+
+            <button id="addBtn">
+                <i class="fa-solid fa-plus"></i>
+            </button>
+
+        </div>
+
+        <!-- Search -->
+        <div class="search-box">
+
+            <input type="text"
+                id="search"
+                placeholder="Search task...">
+
+        </div>
+
+        <!-- Filters -->
+
+        <div class="filters">
+
+            <button class="filter active"
+                data-filter="all">
+                All
+            </button>
+
+            <button class="filter"
+                data-filter="active">
+                Active
+            </button>
+
+            <button class="filter"
+                data-filter="completed">
+                Completed
+            </button>
+
+        </div>
+
+        <!-- Statistics -->
+
+        <div class="stats">
+
+            <div class="card">
+                <h2 id="totalTask">0</h2>
+                <p>Total</p>
+            </div>
+
+            <div class="card">
+                <h2 id="completedTask">0</h2>
+                <p>Completed</p>
+            </div>
+
+            <div class="card">
+                <h2 id="pendingTask">0</h2>
+                <p>Pending</p>
+            </div>
+
+        </div>
+
+        <!-- Progress -->
+
+        <div class="progress-box">
+
+            <div class="progress">
+
+                <div id="progressBar"></div>
+
+            </div>
+
+            <p id="progressText">
+                0% Completed
+            </p>
+
+        </div>
+
+        <!-- Task List -->
+
+        <ul id="taskList">
+
+            <!-- Tasks will appear here -->
+
+        </ul>
+
+        <!-- Buttons -->
+
+        <div class="bottom-buttons">
+
+            <button id="clearCompleted">
+                <i class="fa-solid fa-trash"></i>
+                Clear Completed
+            </button>
+
+            <button id="clearAll">
+                <i class="fa-solid fa-trash-can"></i>
+                Clear All
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- Floating Button -->
+
+    <button id="floatingBtn">
+
+        <i class="fa-solid fa-plus"></i>
+
+    </button>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            Designed & Developed by <strong>Your Name</strong>
+        </p>
+
+    </footer>
+
+    <script src="todo.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stone Paper Scissors</title>
+
+    <link rel="stylesheet" href="sps.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>✊ Stone Paper Scissors ✋</h1>
+
+        <div class="score-board">
+
+            <div class="score">
+                <h2 id="userScore">0</h2>
+                <p>You</p>
+            </div>
+
+            <div class="score">
+                <h2 id="computerScore">0</h2>
+                <p>Computer</p>
+            </div>
+
+        </div>
+
+        <div class="choices">
+
+            <button class="choice" data-choice="stone">
+                ✊
+                <span>Stone</span>
+            </button>
+
+            <button class="choice" data-choice="paper">
+                ✋
+                <span>Paper</span>
+            </button>
+
+            <button class="choice" data-choice="scissors">
+                ✌️
+                <span>Scissors</span>
+            </button>
+
+        </div>
+
+        <div class="result">
+
+            <h2 id="message">Choose Your Move!</h2>
+
+            <p>
+                You:
+                <span id="userChoice">-</span>
+            </p>
+
+            <p>
+                Computer:
+                <span id="computerChoice">-</span>
+            </p>
+
+        </div>
+
+        <button id="resetBtn">
+            Reset Game
+        </button>
+
+    </div>
+
+    <script src="sps.js"></script>
+
+</body>
+</html>
